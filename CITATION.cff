@@ -1,0 +1,26 @@
+cff-version: 1.2.0
+message: "If you use these materials, please cite them as below."
+title: "kemer-chania-absa: Python scripts, lexicons and statistical outputs for a longitudinal aspect-based sentiment analysis of accommodation establishments in Kemer and Chania"
+type: software
+version: 1.0.0
+authors:
+  - family-names: "Aktaş"
+    given-names: "Tuğrul"
+    affiliation: "Yalova University"
+    orcid: "https://orcid.org/0000-0002-2018-8181"
+  - family-names: "Cilacı Tombuş"
+    given-names: "Ayşe"
+    affiliation: "Gebze Technical University"
+    orcid: "https://orcid.org/0000-0002-0556-7482"
+repository-code: "https://github.com/anonymous774100/kemer-chania-absa"
+license:
+  - MIT
+  - CC-BY-4.0
+keywords:
+  - destination competitiveness
+  - aspect-based sentiment analysis
+  - lexicon-based sentiment analysis
+  - natural language processing
+  - online reviews
+  - seasonality
+  - COVID-19 recovery
