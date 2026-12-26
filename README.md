@@ -89,7 +89,7 @@ Generative AI tools, Claude Opus 5.5 (Anthropic) and, in the early stage of codi
 
 ## Citation
 
-If you use these materials, please cite the article above and this repository (see `CITATION.cff`). Zenodo DOI: [to be added after the first release].
+If you use these materials, please cite the article above and this repository (see `CITATION.cff`). Zenodo DOI: https://doi.org/10.5281/zenodo.25660968 (v1.0.0). All versions: https://doi.org/10.5281/zenodo.25660967.
 
 ## Contact
 
