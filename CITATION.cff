@@ -13,9 +13,7 @@ authors:
     affiliation: "Gebze Technical University"
     orcid: "https://orcid.org/0000-0002-0556-7482"
 repository-code: "https://github.com/anonymous774100/kemer-chania-absa"
-license:
-  - MIT
-  - CC-BY-4.0
+license: MIT
 keywords:
   - destination competitiveness
   - aspect-based sentiment analysis
